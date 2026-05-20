@@ -1,0 +1,332 @@
+@media (max-width: 992px) {
+  .nav {
+    width: 90%;
+    padding: 0 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .links ul {
+    gap: 15px;
+  }
+
+  .links ul li a {
+    font-size: 13px;
+  }
+
+  .but button {
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+
+  .parent {
+    width: 90%;
+  }
+
+  .chiled {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .content,
+  .pic {
+    width: 100%;
+  }
+
+  .hero {
+    font-size: 65px;
+  }
+
+  .prag {
+    font-size: 22px;
+  }
+
+  .butt {
+    flex-wrap: wrap;
+  }
+
+  .butt button {
+    width: 220px;
+  }
+
+  .train {
+    width: 90%;
+    flex-direction: column;
+  }
+
+  .box1 {
+    width: 100%;
+  }
+
+  .train2 {
+    width: 100%;
+    position: static;
+  }
+
+  .card,
+  .card1,
+  .card2 {
+    flex-direction: column;
+  }
+
+  .im,
+  .im0,
+  .im4 {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .reviow,
+  .reviow1,
+  .reviow2 {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+
+  .authers {
+    width: 90%;
+    flex-wrap: wrap;
+  }
+
+  .cart1 {
+    width: calc(50% - 15px);
+  }
+
+  .cart3 {
+    width: 100%;
+  }
+
+  .ll::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .biger {
+    width: 90%;
+    flex-direction: column;
+  }
+
+  .twocarts,
+  .say {
+    width: 100%;
+  }
+
+  .foot-container {
+    width: 90%;
+    flex-wrap: wrap;
+  }
+
+  .foot1,
+  .foot2,
+  .foot3 {
+    width: 100%;
+  }
+
+  .copy {
+    width: 90%;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+}
+@media (max-width: 768px) {
+  .nav {
+    width: 92%;
+    height: 70px;
+    padding: 0 15px;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .but button {
+    padding: 10px 15px;
+    font-size: 11px;
+  }
+
+  .parent {
+    margin-top: 120px;
+    width: 90%;
+  }
+
+  .hero {
+    font-size: 42px;
+    line-height: 1.2;
+  }
+
+  .content .hed {
+    width: 130px;
+    font-size: 12px;
+  }
+
+  .prag {
+    font-size: 18px;
+  }
+
+  .prag p {
+    padding: 15px;
+  }
+
+  .butt {
+    flex-direction: column;
+  }
+
+  .butt button {
+    width: 100%;
+  }
+
+  .li {
+    right: -10px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .tech {
+    padding: 30px 0;
+  }
+
+  .train {
+    width: 90%;
+  }
+
+  .hed {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .hed h3 {
+    font-size: 28px;
+  }
+
+  .card,
+  .card1,
+  .card2 {
+    padding: 15px;
+  }
+
+  .im1 h4,
+  .im2 h4,
+  .im5 h4 {
+    font-size: 20px;
+  }
+
+  .im1 p,
+  .im2 p,
+  .im5 p {
+    font-size: 14px;
+  }
+
+  .reviow,
+  .reviow1,
+  .reviow2 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .car1,
+  .car2 {
+    padding: 18px;
+  }
+
+  .car1 h4,
+  .car2 h4 {
+    font-size: 24px;
+  }
+
+  .car1 span {
+    font-size: 35px;
+  }
+
+  .pot button {
+    width: 100%;
+    font-size: 16px;
+    padding: 16px;
+  }
+  .op h3 {
+    font-size: 28px;
+  }
+
+  .op p {
+    font-size: 16px;
+  }
+
+  .authers {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .cart1,
+  .cart3 {
+    width: 100%;
+  }
+
+  .cart1 h4 {
+    font-size: 24px;
+  }
+
+  .cart1 p:last-of-type {
+    font-size: 14px;
+  }
+
+  .ll::before {
+    width: 120px;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .opp h3 {
+    font-size: 28px;
+  }
+
+  .opp p {
+    font-size: 13px;
+  }
+
+  .llw {
+    width: 100px;
+    height: 6px;
+  }
+
+  .twocarts h4,
+  .say h4 {
+    font-size: 22px;
+  }
+
+  .parts span {
+    font-size: 13px;
+  }
+
+  .puttom button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .review p {
+    font-size: 13px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .foot1 h3 {
+    font-size: 20px;
+  }
+
+  .foot2 h4,
+  .foot3 h4 {
+    font-size: 16px;
+  }
+}
+
